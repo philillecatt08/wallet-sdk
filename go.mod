@@ -1,6 +1,6 @@
 module wallet-sdk
 
-go 1.18
+go 1.25
 
 replace github.com/cometbft/cometbft => github.com/CoinsDo/cometbft v0.0.0-20230627094634-a56fbdd14548
 
@@ -49,7 +49,6 @@ require (
 	github.com/ltcsuite/ltcwallet/wallet/txauthor v1.1.0
 	github.com/ltcsuite/ltcwallet/wallet/txrules v1.2.0
 	github.com/ltcsuite/ltcwallet/wallet/txsizes v1.1.0
-	github.com/magiconair/properties v1.8.6
 	github.com/minio/blake2b-simd v0.0.0-20160723061019-3f5f724cb5b1
 	github.com/near/borsh-go v0.3.1-0.20210831082424-4377deff6791
 	github.com/portto/solana-go-sdk v1.18.0
@@ -144,6 +143,7 @@ require (
 	github.com/jmhodges/levigo v1.0.0 // indirect
 	github.com/lib/pq v1.10.7 // indirect
 	github.com/libp2p/go-buffer-pool v0.1.0 // indirect
+	github.com/magiconair/properties v1.8.6 // indirect
 	github.com/matttproud/golang_protobuf_extensions v1.0.4 // indirect
 	github.com/minio/highwayhash v1.0.2 // indirect
 	github.com/minio/sha256-simd v0.1.1-0.20190913151208-6de447530771 // indirect
@@ -236,7 +236,7 @@ require (
 	github.com/gtank/ristretto255 v0.1.2 // indirect
 	github.com/json-iterator/go v1.1.12 // indirect
 	github.com/kkdai/bstream v1.0.0 // indirect
-	github.com/klauspost/compress v1.16.3 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/logrusorgru/aurora v2.0.3+incompatible // indirect
 	github.com/mattn/go-colorable v0.1.13 // indirect
 	github.com/mattn/go-isatty v0.0.17 // indirect
